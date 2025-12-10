@@ -18,3 +18,25 @@ Matplotlib, Seaborn,
 Scikit-learn,
 TensorFlow/Keras,
 yfinance
+
+Clone the repository
+
+git clone https://github.com/<your-username>/stock-price-analyzer.git
+cd stock-price-analyzer
+
+
+Create a virtual environment (optional but recommended)
+
+python -m venv venv
+source venv/bin/activate   # Linux/Mac
+venv\Scripts\activate      # Windows
+
+
+Install dependencies
+
+pip install -r requirements.txt
+
+
+Run the application
+
+python app.py
